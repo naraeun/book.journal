@@ -29,6 +29,7 @@
 | [엘자의 하인](../reviews/drama/radio_theater/엘자의_하인.md) | 경규, 경찰, 어른 동기 |
 | [오로라 상회의 집사들](../reviews/drama/radio_theater/오로라_상회의_집사들.md) | 준이, 남학생2 |
 | [죽은 왕녀를 위한 파반느](../reviews/drama/radio_theater/죽은_왕녀를_위한_파반느.md) | 주임, 버스기사 |
+| [파우사](../reviews/drama/radio_theater/파우사.md) | 편승진, 서정원, 해설, 의사, 경호원, 교도관, 감독, 팬, 기자, 남자, 댓글 |
 
 ## 강한별
 
@@ -82,6 +83,7 @@
 | [엘자의 하인](../reviews/drama/radio_theater/엘자의_하인.md) | 순택, 구관조 |
 | [오로라 상회의 집사들](../reviews/drama/radio_theater/오로라_상회의_집사들.md) | 청년, 외국인노동자 |
 | [죽은 왕녀를 위한 파반느](../reviews/drama/radio_theater/죽은_왕녀를_위한_파반느.md) | 박영감, 학생1, 직원, 알바3(남), 환자 |
+| [파우사](../reviews/drama/radio_theater/파우사.md) | 과장, 심판, 선수, 기자, 안내요원, 해설, 팬, 사진사, 경찰, 재소자, 사장, 캐스터, 감정인, 댓글, 친구, 팬 |
 
 ## 김도윤
 
@@ -89,6 +91,7 @@
 |------|------|
 | [달까지 가자](../reviews/drama/radio_theater/달까지_가자.md) | 회계팀장, 회사 직원, 승객, 앵커, PC방 사장 |
 | [서울의 선인](../reviews/drama/radio_theater/서울의_선인.md) | 신 사장, 재문, 편의점 직원, 건달, 경찰, 남자, 기자, 주민 |
+| [파우사](../reviews/drama/radio_theater/파우사.md) | 해설, 코치, 댓글, 고객, 기사, 아나운서, 스태프, 검사, 직원, 교도관, 기자, 강민 변호사, 남자, 친구, 팬 |
 
 ## 김봄
 
@@ -170,6 +173,7 @@
 |------|------|
 | [달까지 가자](../reviews/drama/radio_theater/달까지_가자.md) | 국밥집 직원, 카페 직원, 회사 지원 ,안내방송, 항공사 직원, 관광객, 앵커, 손님 |
 | [서울의 선인](../reviews/drama/radio_theater/서울의_선인.md) | 아기 성갑, 주민, 사장2, 내비게이션, 기상캐스터, 사회자, 사서함 음성, 직원, 안내, 승무원,친구, 아나운서 |
+| [파우사](../reviews/drama/radio_theater/파우사.md) | 최제이든, 주방 이모, 호텔 직원, 간호사, 팬, 기자, 여자, 팬 |
 
 ## 김익태
 
@@ -190,6 +194,7 @@
 |------|------|
 | [싱글빌](../reviews/drama/radio_theater/싱글빌.md) | 윤성 |
 | [죽은 왕녀를 위한 파반느](../reviews/drama/radio_theater/죽은_왕녀를_위한_파반느.md) | 강수호 |
+| [파우사](../reviews/drama/radio_theater/파우사.md) | 천명관 |
 
 ## 김자연
 
@@ -253,6 +258,7 @@
 |------|------|
 | [달까지 가자](../reviews/drama/radio_theater/달까지_가자.md) | 동준, 회사 직원, 승객, 손님, 디제이, 카페 사장 |
 | [서울의 선인](../reviews/drama/radio_theater/서울의_선인.md) | 병호, 호건, 주민, 친구1, 건달2, 기자, 건달들, 경찰, 점원 |
+| [파우사](../reviews/drama/radio_theater/파우사.md) | 공수일, 장내 아나운서, 캐스터, 의료진, 선수, 팀 주치의, 사회자, 안내요원, 경찰, 중계, 해설 위원, 기자, 남자, 댓글, 팬, 친구 |
 
 ## 박기욱
 
@@ -371,6 +377,7 @@
 | [엘자의 하인](../reviews/drama/radio_theater/엘자의_하인.md) | 어른 하인, 만식, 경찰2 |
 | [오로라 상회의 집사들](../reviews/drama/radio_theater/오로라_상회의_집사들.md) | 노인, 기사, 행인, 강사, 점원 |
 | [죽은 왕녀를 위한 파반느](../reviews/drama/radio_theater/죽은_왕녀를_위한_파반느.md) | 이웃집 남자, 버스기사, 남학생, 알바2(남), 승객3, 환자 |
+| [파우사](../reviews/drama/radio_theater/파우사.md) | 이삭, 캐스터, 인터뷰어, 업자, 팬, 괴한, 진행자, 변호사, 기자, 친구 |
 
 ## 백선우
 
@@ -440,6 +447,7 @@
 | 작품 | 역할 |
 |------|------|
 | [꿈으로 갈게](../reviews/drama/radio_theater/꿈으로_갈게.md) | 수현 |
+| [파우사](../reviews/drama/radio_theater/파우사.md) | 한소미, 뉴스 앵커, 병원 직원 |
 
 ## 심규혁
 
@@ -528,6 +536,7 @@
 | [엘자의 하인](../reviews/drama/radio_theater/엘자의_하인.md) | 담임, 엘자2, 무당, 반장 |
 | [오로라 상회의 집사들](../reviews/drama/radio_theater/오로라_상회의_집사들.md) | 알바 |
 | [죽은 왕녀를 위한 파반느](../reviews/drama/radio_theater/죽은_왕녀를_위한_파반느.md) | 연예뉴스 MC, 여학생1, 알바2(여) |
+| [파우사](../reviews/drama/radio_theater/파우사.md) | 마일리, 소녀NPC, 간호사, 옆집 여자, 작가, 기자, 점원, 의사, 판사, 댓글, 전자음 |
 
 ## 윤세웅
 
@@ -615,6 +624,7 @@
 | [엘자의 하인](../reviews/drama/radio_theater/엘자의_하인.md) | 사장, 영수, 흔탁 |
 | [오로라 상회의 집사들](../reviews/drama/radio_theater/오로라_상회의_집사들.md) | 남학생1, 아재2, 선배, 수강생1 |
 | [죽은 왕녀를 위한 파반느](../reviews/drama/radio_theater/죽은_왕녀를_위한_파반느.md) | 황영감, 의사, 친구1, 알바1(남), 환자 |
+| [파우사](../reviews/drama/radio_theater/파우사.md) | 양 이사, 인터뷰어, 대여점 직원, 댓글 |
 
 ## 이자영
 
@@ -699,6 +709,7 @@
 |------|------|
 | [러브 몬스터](../reviews/drama/radio_theater/러브_몬스터.md) | 조우경 |
 | [스파클](../reviews/drama/radio_theater/스파클.md) | 아빠 |
+| [파우사](../reviews/drama/radio_theater/파우사.md) | 최강민 |
 | [하쿠다 사진관](../reviews/drama/radio_theater/하쿠다_사진관.md) | 석영 |
 
 ## 전종건
@@ -740,6 +751,7 @@
 | [엘자의 하인](../reviews/drama/radio_theater/엘자의_하인.md) | 송엘자 |
 | [오로라 상회의 집사들](../reviews/drama/radio_theater/오로라_상회의_집사들.md) | 미진, 안내멘트, 점원, 스탭 |
 | [죽은 왕녀를 위한 파반느](../reviews/drama/radio_theater/죽은_왕녀를_위한_파반느.md) | 김주애, 간호사 |
+| [파우사](../reviews/drama/radio_theater/파우사.md) | 현아, 안젤라, 기자 |
 
 ## 정문주
 
@@ -747,6 +759,7 @@
 |------|------|
 | [달까지 가자](../reviews/drama/radio_theater/달까지_가자.md) | 김비서, 승객, 핫도그집 상인, 항공사 직원, 내비게이션, 회사 직원, 카페 직원 |
 | [서울의 선인](../reviews/drama/radio_theater/서울의_선인.md) | 도준 여친, 주민, 아나운서, 안내방송, 주무관, 안내멘트, 점원 |
+| [파우사](../reviews/drama/radio_theater/파우사.md) | 직원, 기자, 댓글, 간호사, PD, 안내방송, 호텔 직원, 진행자 |
 
 ## 정상일
 
@@ -788,6 +801,7 @@
 | [엘자의 하인](../reviews/drama/radio_theater/엘자의_하인.md) | 동기 |
 | [오로라 상회의 집사들](../reviews/drama/radio_theater/오로라_상회의_집사들.md) | 여학생, 여직원, 주인 |
 | [죽은 왕녀를 위한 파반느](../reviews/drama/radio_theater/죽은_왕녀를_위한_파반느.md) | 은희 모, 7세 아이(남), 알바3(여), 간호사 |
+| [파우사](../reviews/drama/radio_theater/파우사.md) | 천준우, 재판장 |
 
 ## 정수현
 
@@ -843,6 +857,7 @@
 | [엘자의 하인](../reviews/drama/radio_theater/엘자의_하인.md) | 옥선이모, 담임, 안내 |
 | [오로라 상회의 집사들](../reviews/drama/radio_theater/오로라_상회의_집사들.md) | AI애니, 안내방송, 소미 |
 | [죽은 왕녀를 위한 파반느](../reviews/drama/radio_theater/죽은_왕녀를_위한_파반느.md) | 알바1(여), 간호사 |
+| [파우사](../reviews/drama/radio_theater/파우사.md) | 할머니, 의사, 기자, 앵커, 뉴스, 판사, 기자, 시터, 진행자, 명관 변호사, 여배우, 여자, 게임 음성, 인터뷰어 |
 
 ## 주예진
 
