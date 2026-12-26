@@ -19,7 +19,7 @@
 | 🎞️ 영상 | [video/video.md](video/video.md) | [reviews/video/](reviews/video/) |
 | 🏃 달리기 | [running/](running/) · [통계](running/stats.md) | |
 | ✍️ 작가별 | [authors/](authors/) | |
-| ⭐ 기억에 남는 책 | [picks/](picks/) | |
+| ⭐ 기억에 남는 책 | [picks/](picks/index.md) | |
 | 📂 주제별 | [topics/](topics/) | |
 
 ## 독서 통계
