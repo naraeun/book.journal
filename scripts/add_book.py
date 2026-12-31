@@ -73,6 +73,20 @@ def get_last_numbers(rows: list[str]) -> tuple[int, int]:
     return total_num, year_num
 
 
+def get_global_last_total() -> int:
+    """모든 연도 파일에서 마지막 통산 번호 추출 (새 연도 파일의 번호 이월용)"""
+    last = 0
+    for f in BOOKS_DIR.glob("*.md"):
+        if not f.stem.isdigit():
+            continue
+        rows = [l for l in f.read_text(encoding="utf-8").splitlines()
+                if l.strip().startswith("|")
+                and not re.search(r"[-:]{2,}", l)
+                and "번호" not in l]
+        last = max(last, get_last_numbers(rows)[0])
+    return last
+
+
 def make_row(month: int, total_num: int, title: str,
              author: str, year_num: int, category: str) -> str:
     return f"| {month} | {total_num} | {title} | {author} | {year_num} | {category} | | |\n"
@@ -263,6 +277,7 @@ def main():
             and not re.search(r"[-:]{2,}", l)
             and "번호" not in l]
     last_total, last_year_num = get_last_numbers(rows)
+    last_total = max(last_total, get_global_last_total())
 
     total_num = last_total + 1
     year_num = last_year_num + 1
