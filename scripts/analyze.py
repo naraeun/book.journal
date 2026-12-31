@@ -10,6 +10,12 @@ import os
 from pathlib import Path
 from collections import defaultdict, Counter
 from datetime import datetime
+from zoneinfo import ZoneInfo
+
+
+def now_kst() -> datetime:
+    """GitHub Actions(UTC)에서도 한국 시간 기준으로 연도/월을 판단한다."""
+    return datetime.now(ZoneInfo("Asia/Seoul"))
 
 try:
     from .author_utils import split_authors
@@ -188,7 +194,7 @@ def analyze(books: list[dict]) -> dict:
     stats["review_link_rate"] = (review_linked, total)
 
     # 올해 월별 독서량
-    current_year = datetime.now().year
+    current_year = now_kst().year
     current_year_books = [b for b in books if b["연도"] == current_year]
     monthly_current = Counter()
     for b in current_year_books:
@@ -213,7 +219,7 @@ def render_bar(value: int, max_value: int, width: int = 20) -> str:
 
 
 def generate_stats_md(stats: dict) -> str:
-    now = datetime.now().strftime("%Y-%m-%d %H:%M")
+    now = now_kst().strftime("%Y-%m-%d %H:%M")
     lines = [
         "# 📊 독서 통계",
         f"\n> 마지막 갱신: {now}\n",
@@ -225,8 +231,8 @@ def generate_stats_md(stats: dict) -> str:
     lines.append("| 연도 | 권수 | 월평균 | 그래프 |")
     lines.append("|------|-----:|-------:|--------|")
     max_year_count = max(stats["by_year"].values()) if stats["by_year"] else 1
-    current_year = datetime.now().year
-    current_month = datetime.now().month
+    current_year = now_kst().year
+    current_month = now_kst().month
     for year, count in stats["by_year"].items():
         months = current_month if year == current_year else 12
         monthly_avg = round(count / months, 1)
